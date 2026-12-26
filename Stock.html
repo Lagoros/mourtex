@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ask Mourtex Private Limited about current spare parts availability.">
+  <title>Spare Parts Stock | Mourtex Private Limited</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-slideshow" aria-hidden="true">
+    <div class="background-slide"></div>
+    <div class="background-slide"></div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Mourtex Private Limited home">
+        <img src="mourtex-logo.jpeg" alt="Mourtex Private Limited logo">
+        <span>Mourtex Private Limited</span>
+      </a>
+      <div class="nav-contacts">
+        <a class="nav-contact"
+           href="https://wa.me/263784320721"
+           target="_blank"
+           rel="noopener"
+           aria-label="Visit the WhatsApp shop">
+          <span class="whatsapp-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <path d="M26 15.5a10 10 0 0 1-14.8 8.7L6 26l1.8-5A10 10 0 1 1 26 15.5Z"></path>
+              <path d="M12 11.5c.5-.7 1.1-.6 1.5-.1l1.2 1.8c.3.4.2.8-.2 1.2l-.8.8c.7 1.5 1.8 2.6 3.3 3.3l.8-.9c.3-.4.8-.5 1.2-.2l1.8 1.2c.5.3.6 1 .1 1.5-.7.8-1.7 1.2-2.8 1-4-.8-7.1-3.9-7.9-7.9-.2-1 .2-2.1 1-2.7Z"></path>
+            </svg>
+          </span>
+          <span class="contact-copy">
+            <strong>Visit shop</strong>
+            <span>Open WhatsApp chat</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <div class="container">
+      <a class="back-link" href="index.html">Back to home</a>
+      <section class="stock-card" aria-labelledby="stock-shop-title">
+        <h1 id="stock-shop-title">Visit shop</h1>
+        <p>
+          Message the Supervisor to browse the WhatsApp Business catalog and choose products,
+          or enter a specific part below.
+        </p>
+        <a class="nav-contact stock-contact"
+           href="https://wa.me/263784320721"
+           target="_blank"
+           rel="noopener"
+           aria-label="Visit the Supervisor on WhatsApp">
+          <span class="whatsapp-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <path d="M26 15.5a10 10 0 0 1-14.8 8.7L6 26l1.8-5A10 10 0 1 1 26 15.5Z"></path>
+              <path d="M12 11.5c.5-.7 1.1-.6 1.5-.1l1.2 1.8c.3.4.2.8-.2 1.2l-.8.8c.7 1.5 1.8 2.6 3.3 3.3l.8-.9c.3-.4.8-.5 1.2-.2l1.8 1.2c.5.3.6 1 .1 1.5-.7.8-1.7 1.2-2.8 1-4-.8-7.1-3.9-7.9-7.9-.2-1 .2-2.1 1-2.7Z"></path>
+            </svg>
+          </span>
+          <span class="contact-copy">
+            <strong>Visit shop</strong>
+            <span>Open WhatsApp chat</span>
+          </span>
+        </a>
+        <form class="part-search" id="part-request-form">
+          <label for="part-name">Looking for a specific part?</label>
+          <div class="part-search-row">
+            <input
+              id="part-name"
+              name="part"
+              type="text"
+              placeholder="Enter a part name or number"
+              required>
+            <button class="page-cta" type="submit">Send</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">Mourtex Private Limited</div>
+  </footer>
+  <script src="background.js" defer></script>
+  <script src="stock.js" defer></script>
+</body>
+</html>
